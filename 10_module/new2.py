@@ -29,3 +29,9 @@ import sys
 sys.exit()
 
 print('last line')
+
+#pip install lib_name
+#pip uninstall lib_name
+#pip list/pip freeze
+#pip install lib_name==version
+#pip install --upgrade lib_name
