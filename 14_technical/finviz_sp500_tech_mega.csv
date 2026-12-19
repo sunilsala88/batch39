@@ -1,0 +1,19 @@
+Ticker,Company,Sector,Industry,Country,Market Cap,P/E,Price,Change,Volume
+AAPL,Apple Inc,Technology,Consumer Electronics,USA,5026250000000.0,38.54,345.87,-0.0028000000000000004,34402713.0
+AMAT,Applied Materials Inc,Technology,Semiconductor Equipment & Materials,USA,255220000000.0,25.48,321.6,-0.0653,6946486.0
+AMD,Advanced Micro Devices Inc,Technology,Semiconductors,USA,739910000000.0,98.06,451.14,-0.0801,34689941.0
+ANET,Arista Networks Inc,Technology,Computer Hardware,USA,247690000000.0,52.64,196.05,-0.0254,6204694.0
+AVGO,Broadcom Inc,Technology,Semiconductors,USA,1514100000000.0,40.49,317.18,-0.0782,28289085.0
+CRWD,Crowdstrike Holdings Inc,Technology,Software - Infrastructure,USA,275490000000.0,2871.21,267.31,-0.0159,11741614.0
+CSCO,Cisco Systems Inc,Technology,Communication Equipment,USA,431540000000.0,29.14,109.46,0.0037,23099677.0
+DELL,Dell Technologies Inc,Technology,Computer Hardware,USA,225820000000.0,14.94,355.17,-0.0559,6911110.0
+IBM,International Business Machines Corp,Technology,Information Technology Services,USA,255760000000.0,23.08,270.61,-0.0148,7826568.0
+INTC,Intel Corp,Technology,Semiconductors,USA,310980000000.0,,58.51,-0.0722,110337757.0
+LRCX,Lam Research Corp,Technology,Semiconductor Equipment & Materials,USA,245460000000.0,29.24,196.5,-0.06849999999999999,10859461.0
+MSFT,Microsoft Corp,Technology,Software - Infrastructure,USA,3341790000000.0,23.5,450.0,-0.0366,28213525.0
+MU,Micron Technology Inc,Technology,Semiconductors,USA,931340000000.0,9.8,727.08,-0.0447,36437197.0
+NVDA,NVIDIA Corp,Technology,Semiconductors,USA,3345320000000.0,14.91,138.81,-0.0781,345843801.0
+ORCL,Oracle Corp,Technology,Software - Infrastructure,USA,303280000000.0,15.29,97.52,-0.0944,56804537.0
+PANW,Palo Alto Networks Inc,Technology,Software - Infrastructure,USA,383090000000.0,756.75,466.61,0.0102,9408136.0
+PLTR,Palantir Technologies Inc,Technology,Software - Infrastructure,USA,428700000000.0,124.7,177.92,-0.0212,14798573.0
+TXN,Texas Instruments Inc,Technology,Semiconductors,USA,257860000000.0,36.61,282.19,-0.042199999999999994,7014768.0
