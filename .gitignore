@@ -1,0 +1,4 @@
+nifty50_1min/
+__pycache__/
+*.pyc
+.DS_Store
